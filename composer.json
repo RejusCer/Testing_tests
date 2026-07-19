@@ -1,17 +1,17 @@
 {
-    "name": "rejus/phpunittests",
+    "name": "rejus/testing_tests",
     "autoload": {
         "psr-4": {
-            "Rejus\\Phpunittests\\": "src/"
+            "Rejus\\TestingTests\\": "src/"
         }
     },
     "authors": [
         {
-            "name": "RejusCer",
-            "email": "rejusvaldo123@gmail.com"
+            "name": "Rėjus Černiauskas",
+            "email": "75302224+RejusCer@users.noreply.github.com"
         }
     ],
     "require-dev": {
-        "phpunit/phpunit": "^11.5"
+        "phpunit/phpunit": "^10.5"
     }
 }
