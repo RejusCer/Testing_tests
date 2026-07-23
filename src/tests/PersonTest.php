@@ -3,6 +3,9 @@
 declare(strict_types=1);
 
 use PHPUnit\Framework\TestCase;
+
+use Objects\Person;
+
 require dirname(__DIR__) . "/Objects/Person.php";
 
 final class PersonTest extends TestCase

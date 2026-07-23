@@ -1,5 +1,7 @@
 <?php 
 
+namespace Objects;
+
 class Person
 {
   private string $first_name;
@@ -30,5 +32,5 @@ class Person
     return $this->first_name . " " . $this->surname;
   }
 
-  
+
 }
