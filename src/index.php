@@ -13,3 +13,5 @@
 function addIntegers(int $a, int $b): int{
     return $a + $b;
 }
+
+echo addIntegers(2, 3);
